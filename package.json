@@ -12,7 +12,7 @@
     "reinstall": "node -e \"const fs = require('fs'); for (const path of ['node_modules', 'dist', 'coverage', 'package-lock.json']) fs.rmSync(path, { recursive: true, force: true })\" && npm install"
   },
   "dependencies": {
-    "axios": "1.18.0",
+    "axios": "1.20.0",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "react-router-dom": "7.18.2"
